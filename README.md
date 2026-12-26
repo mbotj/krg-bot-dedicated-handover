@@ -2,7 +2,7 @@
 
 同一个业务组关联了多个专群，改完欢迎语，下一班怎么知道哪些群已经检查过？用一行记录一个群里的一件事，接班人复核后再确认。表格可以离线填写，不会修改群资料。
 
-**[下载 Excel 表格](https://github.com/mbotj/krg-bot-dedicated-handover/raw/refs/heads/main/handover.xlsx)**　[查看专群机器人功能与套餐](https://krgbot.com/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_toolkits&utm_content=handover)　[打开操作指南](https://krgbot.com/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_toolkits&utm_content=handover#guide)
+**[下载 Excel 表格](https://github.com/mbotj/krg-bot-dedicated-handover/raw/refs/heads/main/handover.xlsx)**　[查看专群机器人功能与套餐](https://krgbot.com/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_toolkits&utm_content=handover)　[打开操作指南](https://krgbot.com/yiitd/guide)
 
 ## 交班前先分清影响范围
 
@@ -31,6 +31,10 @@
 发出后重新打开群资料核对。需要恢复时按相同格式填回原名称。台账仅记录结果，不能授予权限或代替交易确认。
 
 表内预留 60 行。使用群代号和岗位代号，填好后只在内部流转。
+
+## 结合 KRG BOT 操作指南复核
+
+[核对业务组归属](https://krgbot.com/yiitd/guide#business-group)　·　[复查消息配置](https://krgbot.com/yiitd/guide#yiitd-messages)
 
 ## 相关入口
 
